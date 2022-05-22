@@ -6,3 +6,7 @@
 
 ### Селектор рубрик
 ![rubrics](https://user-images.githubusercontent.com/20641837/169715726-5e1ec742-92b8-4eb2-893a-9a99bc2a0401.png)
+
+### Настройки
+![settings](https://user-images.githubusercontent.com/20641837/169716101-fec87ccf-3a31-4de9-bac3-d1c3b9f52a5c.png)
+
