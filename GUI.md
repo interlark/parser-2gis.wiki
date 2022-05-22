@@ -1,5 +1,8 @@
 ### Редактор ссылок
+![url_editor](https://user-images.githubusercontent.com/20641837/169715703-423b3e1c-1711-418b-9e09-2f6073325da3.png)
 
 ### Генератор ссылок
+![url_generator](https://user-images.githubusercontent.com/20641837/169715713-f6418aad-f7b5-47a7-a7a6-26ffe8019a54.png)
 
-### Селектор рубрики
+### Селектор рубрик
+![rubrics](https://user-images.githubusercontent.com/20641837/169715726-5e1ec742-92b8-4eb2-893a-9a99bc2a0401.png)
