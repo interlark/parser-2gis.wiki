@@ -1,0 +1,30 @@
+# Ссылки
+Парсер поддерживает работу с несколькими типами ссылок.
+
+
+## Поисковые ссылки
+Основной вид ссылок, они указывают на результат поисковой выдачи и имеют следующий вид:
+```
+https://2gis.ru/<город>/search/<поисковый_запрос>
+```
+Например,
+https://2gis.ru/moscow/search/Аптеки или https://2gis.ru/tula/search/Пряники
+
+<div align="center">
+  <img width="770" height="904" src="https://user-images.githubusercontent.com/20641837/185450601-4cee07c9-87e9-4c97-8e57-53869158ff44.gif" />
+</div>
+
+<br />
+
+## Организации внутри здания
+Такие ссылки указывают на список организаций расположенных в определённом здании, имеют следующий вид:
+```
+https://2gis.ru/<город>/inside/<идентификатор_здания>
+```
+Например,
+https://2gis.ru/novosibirsk/inside/141373143572328 или https://2gis.ru/perm/inside/2252435468892329
+
+
+<div align="center">
+  <img width="770" height="904" src="https://user-images.githubusercontent.com/20641837/185450586-51c82eaf-53ec-4f90-a802-e2d0b1f6d579.gif" />
+</div>
