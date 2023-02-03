@@ -15,8 +15,13 @@
 - Номера телефонов _`Телефон 1`_, _`Телефон 2`_, _`Телефон 3`_, _и т.д._
 - E-mail адреса _`E-mail 1`_, _`E-mail 2`_, _`E-mail 3`_, _и т.д._
 - Адреса веб-сайтов _`Веб-сайт 1`_, _`Веб-сайт 2`_, _`Веб-сайт 3`_, _и т.д._
+- Instagram _`Instagram 1`_, _`Instagram 2`_, _`Instagram 3`_, _и т.д._
 - Twitter _`Twitter 1`_, _`Twitter 2`_, _`Twitter 3`_, _и т.д._
+- Facebook _`Facebook 1`_, _`Facebook 2`_, _`Facebook 3`_, _и т.д._
 - ВКонтакте _`ВКонтакте 1`_, _`ВКонтакте 2`_, _`ВКонтакте 3`_, _и т.д._
+- WhatsApp _`WhatsApp 1`_, _`WhatsApp 2`_, _`WhatsApp 3`_, _и т.д._
+- Viber _`Viber 1`_, _`Viber 2`_, _`Viber 3`_, _и т.д._
+- Telegram _`Telegram 1`_, _`Telegram 2`_, _`Telegram 3`_, _и т.д._
 - YouTube _`YouTube 1`_, _`YouTube 2`_, _`YouTube 3`_, _и т.д._
 - Skype _`Skype 1`_, _`Skype 2`_, _`Skype 3`_, _и т.д._
 - Широта _(В системе [WGS84](https://ru.wikipedia.org/wiki/WGS_84))_ _`Широта`_ 
